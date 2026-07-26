@@ -1,0 +1,9 @@
+# Web 自动化测试依赖
+# 安装: pip install -r requirements.txt
+# 建议在虚拟环境中安装: python -m venv venv && venv\Scripts\activate
+
+selenium==4.46.0
+pytest==9.1.1
+pytest-html==4.2.0
+pytest-xdist==3.8.0
+allure-pytest==2.16.0
